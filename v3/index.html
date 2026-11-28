@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MJ Welding & Safety Corporation · Robotic Welding Solutions</title>
+  <meta name="description" content="Robot spare parts, controllers, servo motors, teach pendants, torches and welding robots for ABB, Panasonic, Motoman, Yaskawa, KUKA and Fanuc. MJ Welding & Safety Corporation, Gurugram, since 2004.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="glow g1" aria-hidden="true"></div>
+<div class="glow g2" aria-hidden="true"></div>
+
+<header class="pill-nav" id="pillNav">
+  <a href="#top" class="logo"><span class="logo-dot">mj</span><span>MJ Welding</span></a>
+  <nav class="links" id="links">
+    <a href="#shop">Products</a>
+    <a href="#about">About</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="quote-btn" id="quoteBtn" aria-label="Open quote list">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5h10l-1.5 9h-10L5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/></svg>
+    <span class="hide-xs">Quote</span><b id="quoteCount">0</b>
+  </button>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero wrap">
+  <a href="#shop" class="announce"><span>New</span> Arc Welding Machine &amp; CRP Welding Robot now available →</a>
+  <h1>Everything your <span class="grad">welding robot</span> needs, in one place.</h1>
+  <p class="sub">Genuine spares, controllers, servo motors, teach pendants and complete welding systems for ABB, Panasonic, Motoman, Yaskawa, KUKA &amp; Fanuc. Trusted by manufacturers since 2004.</p>
+  <div class="hero-btns">
+    <a href="#shop" class="b b-primary">Browse products</a>
+    <a href="#contact" class="b b-soft">Talk to an expert</a>
+  </div>
+
+  <div class="bento" id="bento">
+    <a href="#shop" class="tile t-big" data-cat="controller">
+      <div class="t-copy"><span class="eyebrow">Robotic Controllers</span><h3>Controllers &amp; control cards</h3><p>Panasonic, ABB, KUKA</p></div>
+      <img src="../images/panasonic-tm-1400-g3-robotic-controller-1000x1000.png" alt="Panasonic TM 1400 G3 controller">
+    </a>
+    <div class="tile t-stat">
+      <b>20+</b><span>years supplying robotic welding parts</span>
+    </div>
+    <a href="#shop" class="tile t-img" data-cat="servo">
+      <img src="../images/yaskawa-axis-servo-motor-1000x1000.jpg" alt="Yaskawa servo motor">
+      <span class="chip-in">Servo Motors</span>
+    </a>
+    <a href="#shop" class="tile t-img" data-cat="pendant">
+      <img src="../images/abb-robot-teach-pendant-500x500.jpg" alt="ABB teach pendant">
+      <span class="chip-in">Teach Pendants</span>
+    </a>
+    <div class="tile t-dark">
+      <span class="eyebrow">Brands we serve</span>
+      <div class="brand-cloud"><span>ABB</span><span>Panasonic</span><span>Motoman</span><span>Yaskawa</span><span>KUKA</span><span>Fanuc</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="wrap block">
+  <div class="block-head">
+    <div><span class="eyebrow">Shop by category</span><h2>Find the right part, faster.</h2></div>
+    <div class="arrows"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div>
+  </div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<!-- SHOP -->
+<section class="wrap block" id="shop">
+  <div class="block-head">
+    <div><span class="eyebrow">Products</span><h2>Our full range</h2></div>
+  </div>
+  <div class="shop-bar">
+    <div class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search by name, brand or model" aria-label="Search">
+    </div>
+    <select id="catSel" aria-label="Category"></select>
+    <select id="sort" aria-label="Sort">
+      <option value="">Sort: Featured</option>
+      <option value="asc">Price: Low to High</option>
+      <option value="desc">Price: High to Low</option>
+      <option value="az">Name: A–Z</option>
+    </select>
+  </div>
+  <div class="brand-chips" id="brandChips"></div>
+  <p class="count" id="count"></p>
+  <div class="shop-grid" id="grid"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="wrap block" id="about">
+  <div class="about-bento">
+    <div class="tile a-story">
+      <span class="eyebrow">About us</span>
+      <h2>Two decades of keeping production lines moving.</h2>
+      <p>MJ Welding &amp; Safety Corporation was founded in 2004 in Gurugram, Haryana. We are a wholesaler, distributor and retailer of robotic welding products, including gas savers, robot parts, shock sensors, contact tips, controllers, servo motors and complete welding systems.</p>
+      <p>Our promise is simple: respond quickly, support you technically and supply parts that meet established specifications.</p>
+      <div class="owner"><span class="av">SK</span><div><b>Sanjay Kalra</b><small>Owner</small></div></div>
+    </div>
+    <figure class="tile a-photo"><img src="../images/15951073-board-1647502669076-1000x1000.jpg" alt="MJ Welding sign board"></figure>
+    <div class="tile a-fact"><small>Team</small><b>11–25</b><span>people</span></div>
+    <div class="tile a-fact"><small>Legal status</small><b>Proprietorship</b><span>GST registered</span></div>
+    <figure class="tile a-photo2"><img src="../images/15951073-location-1647502670709-1000x1000.jpg" alt="MJ Welding office"></figure>
+    <div class="tile a-fact"><small>Banker</small><b>HDFC Bank</b><span>GSTIN 06ACOPL7925P1ZR</span></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="wrap block">
+  <div class="block-head center"><div><span class="eyebrow">Why MJ Welding</span><h2>Built around your uptime.</h2></div></div>
+  <div class="why">
+    <div class="why-c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Fast response</h3><p>We act quickly to source and dispatch the parts your robots need.</p></div>
+    <div class="why-c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></div><h3>Technical support</h3><p>Prompt, complete help with part identification, compatibility and fitting.</p></div>
+    <div class="why-c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg></div><h3>Clear communication</h3><p>Timely updates on pricing, stock and delivery from first call to dispatch.</p></div>
+    <div class="why-c"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Standards first</h3><p>Every product follows established specifications and standards.</p></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="wrap block faq-wrap" id="faq">
+  <div><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2><p class="muted">Can't find what you need? <a href="#contact" class="link">Contact us</a>.</p></div>
+  <div class="faq">
+    <details open><summary>Which robot brands do you supply parts for?</summary><p>We supply parts for ABB, Panasonic, Motoman / Yaskawa, KUKA and Fanuc robots, plus Tokinarc contact tips, Motoweld power sources and CRP welding robots.</p></details>
+    <details><summary>How do I get the latest price?</summary><p>Prices on this site are indicative, per piece. Add products to your quote list and send it on WhatsApp, or call us. We'll confirm the current price and availability.</p></details>
+    <details><summary>Which payment modes do you accept?</summary><p>Cash, credit card, cheque, demand draft (DD) and online payment.</p></details>
+    <details><summary>How do you ship orders?</summary><p>Orders are shipped by road.</p></details>
+    <details><summary>Is there a minimum order quantity?</summary><p>Most items can be ordered by the piece. Some items have a minimum order quantity, which is shown in the product details.</p></details>
+    <details><summary>Do you provide a GST invoice?</summary><p>Yes. We are GST registered (GSTIN 06ACOPL7925P1ZR).</p></details>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="wrap block" id="contact">
+  <div class="contact-card">
+    <div class="cc-info">
+      <span class="eyebrow light">Get in touch</span>
+      <h2>Let's get your robot back to work.</h2>
+      <ul>
+        <li><span>Call</span><a class="js-phone" href="#">—</a></li>
+        <li><span>Email</span><a class="js-email" href="#">—</a></li>
+        <li><span>Visit</span><p><b>MJ Welding &amp; Safety Corporation</b><br>Shop No. 4, Gali No. 5, Near Hari Om Rasoi, Madanpuri Road, Gurugram, Haryana – 122001</p></li>
+      </ul>
+      <iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=Madanpuri+Road,+Gurugram,+Haryana+122001&output=embed"></iframe>
+    </div>
+    <form class="cc-form" id="form">
+      <h3>Send an enquiry</h3>
+      <div class="two">
+        <label>Name<input name="name" required></label>
+        <label>Phone<input name="phone" type="tel" required></label>
+      </div>
+      <label>Company<input name="company"></label>
+      <label>What do you need?<textarea name="msg" id="fMsg" rows="5" placeholder="Part name, model number, quantity…"></textarea></label>
+      <button class="b b-primary full" type="submit">Send on WhatsApp</button>
+      <small>Your message opens in WhatsApp, ready to send.</small>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot">
+  <div class="logo"><span class="logo-dot">mj</span><span>MJ Welding &amp; Safety Corporation</span></div>
+  <p>© <span id="yr"></span> · Gurugram, Haryana · Since 2004</p>
+</footer>
+
+<!-- Product sheet -->
+<div class="sheet-bg" id="sheetBg" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sName">
+    <button class="x" id="sheetX" aria-label="Close">✕</button>
+    <div class="sheet-img"><img id="sImg" alt=""></div>
+    <div class="sheet-body">
+      <span class="eyebrow" id="sCat"></span>
+      <h3 id="sName"></h3>
+      <p class="s-price" id="sPrice"></p>
+      <dl class="s-specs" id="sSpecs"></dl>
+      <button class="b b-primary full" id="sAdd">Add to quote list</button>
+    </div>
+  </div>
+</div>
+
+<!-- Quote panel -->
+<div class="panel-bg" id="panelBg" hidden></div>
+<aside class="panel" id="panel" aria-label="Quote list">
+  <div class="panel-head"><h3>Your quote list</h3><button class="x" id="panelX" aria-label="Close">✕</button></div>
+  <div class="panel-list" id="panelList"></div>
+  <div class="panel-foot">
+    <div class="est"><span>Indicative total</span><b id="est">₹0</b></div>
+    <button class="b b-primary full" id="sendQuote">Request quote on WhatsApp</button>
+    <button class="b b-soft full" id="clearQuote">Clear list</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="../js/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

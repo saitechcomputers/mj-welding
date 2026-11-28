@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MJ Welding — Website Designs</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f4f5f8;--ink:#111827;--mute:#6b7280;--card:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;padding:56px 16px}
+    .wrap{max-width:1100px;margin:0 auto}
+    header{text-align:center;margin-bottom:44px}
+    header small{color:var(--mute);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.75rem}
+    h1{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em;margin:8px 0}
+    header p{color:var(--mute)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    a.card{display:flex;flex-direction:column;background:var(--card);border-radius:20px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.06);transition:transform .2s,box-shadow .2s}
+    a.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
+    .sw{height:190px;display:flex;align-items:flex-end;padding:20px;font-weight:800;font-size:1.6rem;letter-spacing:-.02em}
+    .v1 .sw{background:radial-gradient(400px 200px at 80% 0%,rgba(255,106,26,.45),transparent),#0e1116;color:#fff}
+    .v1 .sw span{color:#ff6a1a}
+    .v2 .sw{background:repeating-linear-gradient(-45deg,#ffd400 0 14px,#111 14px 28px);color:#111}
+    .v2 .sw b{background:#efece4;padding:4px 10px;border:2px solid #111;font-weight:900;text-transform:uppercase}
+    .v3 .sw{background:linear-gradient(135deg,#4f46e5,#06b6d4);color:#fff}
+    .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+    .body h2{font-size:1.15rem}
+    .body p{color:var(--mute);font-size:.92rem;flex:1}
+    .go{font-weight:600;font-size:.9rem}
+    footer{text-align:center;color:var(--mute);font-size:.85rem;margin-top:44px}
+    @media (max-width:820px){.grid{grid-template-columns:1fr}.sw{height:140px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <small>Website design options</small>
+      <h1>MJ Welding &amp; Safety Corporation</h1>
+      <p>Choose a design to view. All three share the same products, prices and contact details.</p>
+    </header>
+    <div class="grid">
+      <a class="card v1" href="v1/">
+        <div class="sw">Design <span>&nbsp;V1</span></div>
+        <div class="body"><h2>Industrial Dark</h2><p>Dark theme with orange accents, welding-spark animation and a product popup.</p><span class="go">Open V1 →</span></div>
+      </a>
+      <a class="card v2" href="v2/">
+        <div class="sw"><b>Design V2</b></div>
+        <div class="body"><h2>Technical Catalogue</h2><p>Light paper look with safety yellow, large bold type and grid or list catalogue views.</p><span class="go">Open V2 →</span></div>
+      </a>
+      <a class="card v3" href="v3/">
+        <div class="sw">Design V3</div>
+        <div class="body"><h2>Modern Premium</h2><p>Clean white and blue, bento layout, brand and price filters, and a WhatsApp quote list.</p><span class="go">Open V3 →</span></div>
+      </a>
+    </div>
+    <footer>Gurugram, Haryana · Since 2004</footer>
+  </div>
+</body>
+</html>
