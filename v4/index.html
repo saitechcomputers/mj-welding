@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MJ Welding & Safety Corporation | Robotic Welding Solutions Partner</title>
+  <meta name="description" content="MJ Welding & Safety Corporation, Gurugram (est. 2004) supplies robot spare parts, controllers, servo motors, teach pendants, MIG torches and complete robotic welding systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a href="#top" class="logo">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10"/><path d="M9 29V11l7 10 7-10v18M28 11v12a6 6 0 0 1-6 6" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>MJ Welding</b><small>&amp; Safety Corporation</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#solutions">Solutions</a>
+      <a href="#products">Products</a>
+      <a href="#process">How we work</a>
+      <a href="#company">Company</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="hdr-call js-phone" href="#">—</a>
+    <a href="#contact" class="btn btn-lime sm hide-md">Get a quote</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="tag"><span class="pulse"></span> Robotic welding partner since 2004</p>
+      <h1>Precision parts.<br><em>Zero downtime</em> thinking.</h1>
+      <p class="lead">MJ Welding &amp; Safety Corporation supplies the spares, controllers, motion parts and complete systems that keep robotic welding lines productive, for ABB, Panasonic, Motoman, Yaskawa, KUKA and Fanuc robots.</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn btn-lime">Explore the range <span>→</span></a>
+        <a href="#contact" class="btn btn-ghost">Speak to our team</a>
+      </div>
+      <ul class="hero-points">
+        <li>Parts for 6 robot brands</li>
+        <li>Prompt technical support</li>
+        <li>GST invoicing</li>
+      </ul>
+    </div>
+
+    <div class="showcase" id="showcase" aria-live="polite">
+      <div class="sc-card">
+        <div class="sc-top"><span class="sc-label" id="scCat"></span><span class="sc-idx" id="scIdx"></span></div>
+        <div class="sc-img"><img id="scImg" alt=""></div>
+        <div class="sc-bottom">
+          <div><h3 id="scName"></h3><p id="scPrice"></p></div>
+          <button class="sc-open" id="scOpen" aria-label="View details">↗</button>
+        </div>
+        <div class="sc-bars" id="scBars"></div>
+      </div>
+      <div class="sc-float f1"><b>20+</b><span>Years in<br>business</span></div>
+      <div class="sc-float f2"><b id="heroCount">39</b><span>Products in<br>catalogue</span></div>
+    </div>
+  </div>
+
+  <div class="logos">
+    <div class="wrap logos-in">
+      <span class="logos-t">Parts for leading robot brands</span>
+      <div class="logos-list"><b>ABB</b><b>Panasonic</b><b>Motoman</b><b>Yaskawa</b><b>KUKA</b><b>Fanuc</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTIONS -->
+<section class="sec" id="solutions">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Solutions</span>
+      <h2>One partner for the <em>whole welding cell</em>.</h2>
+      <p>From the smallest consumable to a complete robot, we cover every layer of a robotic welding line.</p>
+    </div>
+    <div class="sol">
+      <div class="sol-tabs" id="solTabs" role="tablist"></div>
+      <div class="sol-panel" id="solPanel"></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap stats-in">
+    <div><b data-to="2004" data-plain="1">2004</b><span>Established</span></div>
+    <div><b data-to="39">39</b><span>Catalogue products</span></div>
+    <div><b data-to="12">12</b><span>Product categories</span></div>
+    <div><b data-to="6">6</b><span>Robot brands supported</span></div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="sec" id="products">
+  <div class="wrap">
+    <div class="sec-head row">
+      <div>
+        <span class="kicker">Product range</span>
+        <h2>The catalogue.</h2>
+      </div>
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search parts, brands, models">
+      </label>
+    </div>
+    <div class="pills" id="pills"></div>
+    <div class="grid" id="grid"></div>
+    <div class="more-wrap"><button class="btn btn-ghost dark" id="more">Show all products</button></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec process" id="process">
+  <div class="wrap">
+    <div class="sec-head light">
+      <span class="kicker">How we work</span>
+      <h2>From enquiry to dispatch, <em>simply</em>.</h2>
+    </div>
+    <ol class="steps">
+      <li><span class="n">01</span><h3>Share your requirement</h3><p>Send the part name, model number or a photo by WhatsApp, phone or email.</p></li>
+      <li><span class="n">02</span><h3>We identify &amp; verify</h3><p>Our team confirms the exact part and its compatibility with your robot.</p></li>
+      <li><span class="n">03</span><h3>Clear quotation</h3><p>You receive a straightforward quote with price and availability.</p></li>
+      <li><span class="n">04</span><h3>Dispatch &amp; support</h3><p>We ship by road and stay available for technical support afterwards.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- COMPANY -->
+<section class="sec" id="company">
+  <div class="wrap company">
+    <div class="co-media">
+      <img class="co-a" src="../images/15951073-board-1647502669076-1000x1000.jpg" alt="MJ Welding sign board">
+      <img class="co-b" src="../images/15951073-location-1647502670709-1000x1000.jpg" alt="MJ Welding office in Gurugram">
+      <div class="co-badge"><b>Since</b><span>2004</span></div>
+    </div>
+    <div class="co-copy">
+      <span class="kicker">Company profile</span>
+      <h2>Built on <em>trust</em>, run on <em>responsiveness</em>.</h2>
+      <p>Founded in 2004 and based in Gurugram, Haryana, MJ Welding &amp; Safety Corporation is a wholesaler, distributor and retailer of robotic welding products, including robot spare parts, shock sensors, contact tips, gas savers, controllers, servo motors and complete welding systems.</p>
+      <blockquote>Responsive to customer needs, prompt and complete technical support, and strict adherence to established specifications and standards.<cite>Our commitment · Led by Sanjay Kalra, Owner</cite></blockquote>
+      <dl class="facts">
+        <div><dt>Nature of business</dt><dd>Wholesaler, Distributor &amp; Retailer</dd></div>
+        <div><dt>Legal status</dt><dd>Proprietorship</dd></div>
+        <div><dt>Team size</dt><dd>11–25 people</dd></div>
+        <div><dt>GSTIN</dt><dd>06ACOPL7925P1ZR</dd></div>
+        <div><dt>Banker</dt><dd>HDFC Bank</dd></div>
+        <div><dt>Payment modes</dt><dd>Cash, Card, Cheque, DD, Online</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="wrap">
+  <div class="cta">
+    <div>
+      <h2>Is a robot waiting on a part?</h2>
+      <p>Send us the model number. We'll reply with price and availability.</p>
+    </div>
+    <div class="cta-btns">
+      <a class="btn btn-lime" id="ctaWa" href="#contact">WhatsApp now</a>
+      <a class="btn btn-ghost js-phone" href="#">—</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec" id="contact">
+  <div class="wrap contact">
+    <div class="ct-left">
+      <span class="kicker">Contact</span>
+      <h2>Let's work <em>together</em>.</h2>
+      <div class="ct-cards">
+        <a class="ct-card js-phone-card" href="#"><span>Call</span><b class="js-phone-text">—</b></a>
+        <a class="ct-card" id="ctWa" href="#"><span>WhatsApp</span><b>Chat with us</b></a>
+        <a class="ct-card js-email-card" href="#"><span>Email</span><b class="js-email-text">—</b></a>
+      </div>
+      <div class="ct-addr">
+        <span>Office</span>
+        <p><b>MJ Welding &amp; Safety Corporation</b><br>Shop No. 4, Gali No. 5, Near Hari Om Rasoi,<br>Madanpuri Road, Gurugram, Haryana – 122001</p>
+      </div>
+      <iframe class="ct-map" title="Map" loading="lazy" src="https://www.google.com/maps?q=Madanpuri+Road,+Gurugram,+Haryana+122001&output=embed"></iframe>
+    </div>
+    <form class="ct-form" id="form">
+      <h3>Request a quotation</h3>
+      <p>Fill in the details and send them to us on WhatsApp.</p>
+      <div class="f2">
+        <label><span>Full name *</span><input name="name" required></label>
+        <label><span>Phone *</span><input name="phone" type="tel" required></label>
+      </div>
+      <label><span>Company</span><input name="company"></label>
+      <label><span>Product of interest</span><select name="cat" id="fCat"></select></label>
+      <label><span>Part / model number</span><input name="part" id="fPart"></label>
+      <label><span>Message</span><textarea name="msg" rows="4" placeholder="Quantity, urgency, robot model…"></textarea></label>
+      <button class="btn btn-forest full" type="submit">Send request <span>→</span></button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a href="#top" class="logo light">
+        <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10"/><path d="M9 29V11l7 10 7-10v18M28 11v12a6 6 0 0 1-6 6" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span><b>MJ Welding</b><small>&amp; Safety Corporation</small></span>
+      </a>
+      <p>Robotic welding parts and systems for manufacturers since 2004.</p>
+    </div>
+    <div><h4>Products</h4><ul id="footCats"></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#company">Profile</a></li><li><a href="#process">How we work</a></li><li><a href="#solutions">Solutions</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Reach us</h4><ul><li><a class="js-phone" href="#">—</a></li><li><a class="js-email" href="#">—</a></li><li>Madanpuri Road, Gurugram<br>Haryana – 122001</li></ul></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© <span id="yr"></span> MJ Welding &amp; Safety Corporation</span><span>GSTIN 06ACOPL7925P1ZR</span></div>
+</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal" hidden>
+  <div class="m-box" role="dialog" aria-modal="true" aria-labelledby="mName">
+    <button class="m-x" id="mX" aria-label="Close">✕</button>
+    <div class="m-img"><img id="mImg" alt=""></div>
+    <div class="m-body">
+      <span class="kicker" id="mCat"></span>
+      <h3 id="mName"></h3>
+      <p class="m-price" id="mPrice"></p>
+      <dl class="m-specs" id="mSpecs"></dl>
+      <div class="m-btns">
+        <a class="btn btn-forest" id="mWa" target="_blank" rel="noopener" href="#">Enquire on WhatsApp</a>
+        <a class="btn btn-ghost dark" id="mForm" href="#contact">Use form</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="../js/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
